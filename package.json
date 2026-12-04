@@ -1,12 +1,12 @@
 {
   "name": "nefit-easy-cli",
-  "version": "4.0.1",
+  "version": "5.0.0",
   "description": "Nefit Easy™ Command Line Interface",
   "bin": {
     "easy": "./bin/easy"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
@@ -18,11 +18,11 @@
     "url": "https://github.com/robertklep/nefit-easy-cli/issues"
   },
   "engines": {
-    "node": ">=6"
+    "node": ">=22.13.0"
   },
   "homepage": "https://github.com/robertklep/nefit-easy-cli#readme",
   "dependencies": {
     "docopt": "^0.6.2",
-    "nefit-easy-commands": "^3.0.1"
+    "nefit-easy-commands": "^4.0.0"
   }
 }
